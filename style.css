@@ -1,0 +1,127 @@
+/* seleccion por etiqueta */
+body {
+	font-family:courier new,sans-serif;
+	background-color:#DFC4F5;
+	margin: 20px;
+}
+
+h1{
+	color:#AE56F5;
+	text-align: center;
+}
+
+h2{
+	color:navy;
+}
+
+p{
+	color:#A95FE8;
+}
+
+/*selección por clase */
+.destacado {
+	color: #9862C4;
+	font-weight: bold;
+}
+
+/*seleciion por ID*/
+#titulo-principal {
+	background-color:#CA9BF2;
+	padding:10 px;
+	border-radius:5px;
+} 
+
+/* estilo para etiquetas de formulario*/
+label {
+    font-weight: bold; 
+    display:inline-block;
+    width: 95px;
+}
+
+input{
+	padding: 5px;
+	border:1px solid #C378FF;
+	border-radius: 3px;
+}
+
+button{
+	background-color:darkblue;
+	color:white;
+	border:none;
+	padding: 8px 15px;
+	border-radius: 5px;
+	cursor:pointer;
+}
+
+
+/*estilo general para la tabla */
+table {
+	border-collapse: collapse;
+	width: 100%;
+	margin: 15px auto;
+	border: 2px solid black;
+}
+
+/* bordes para celdas */
+th,td {;
+	border:1px solid black;
+	padding:8px;
+	text-align: center;
+}
+
+/* encabezados con fondo */
+th {
+	background-color: #DBA7FC;
+} 
+
+/*selccion de hijos*/
+.contenedor p {
+	color: purple;
+}
+
+/*seleccion especifica*/
+.contenedor .nota {
+	font-style: italic;
+	background-color: #eee;
+	padding: 5px;
+}
+
+/*solucion taller*/
+
+
+p{
+	background-color:#EDED72;
+}
+/*6*/
+
+	ul{;
+		list-style-type:circle;
+}
+
+/*7*/
+img{
+	width: 200px;
+	display:block;
+	margin:0 auto;
+}
+/*8*/
+.destacado{
+	border:3px solid purple;
+	padding: 5px;
+}
+/*9*/
+a:hover{
+	color:green;
+}
+
+/*10*/
+.contenedor p:not(.nota){
+	color:blue;
+}
+
+#button{
+	background-color: red;
+}
+button:hover {
+	background-color: gold! important;
+}
